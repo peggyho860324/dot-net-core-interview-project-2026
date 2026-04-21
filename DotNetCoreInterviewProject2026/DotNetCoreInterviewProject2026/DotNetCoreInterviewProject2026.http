@@ -1,0 +1,6 @@
+@DotNetCoreInterviewProject2026_HostAddress = http://localhost:5090
+
+GET {{DotNetCoreInterviewProject2026_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
